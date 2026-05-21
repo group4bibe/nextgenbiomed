@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGenBiomed | Lab to Life</title>
+    <!-- FIXED: Web encoded link string handles the space typo in your CSS file name -->
+    <link rel="stylesheet" href="style%20css.css">
+    <script src="script.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+</head>
+
+<body>
+
+    <!-- RESTORED: Navigation bar header tracking container -->
+    <nav class="navbar">
+        <h2 class="logo">NextGen<span>Biomed</span></h2>
+        <div class="menu">
+            <ul>
+                <li><a href="index.html" class="active">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="Pipeline.html">R&D PIPELINE</a></li>
+                <li><a href="Insights.html">INSIGHTS</a></li>
+                <li><a href="teampage.html">Our Ethos</a></li>
+                <li><a href="contact us.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- MAIN HERO LAYOUT SECTION -->
+    <div class="hero-section">
+        <div class="hero-content">
+            
+            <!-- LEFT COLUMN: NARRATIVE AND DIRECTORY ACTION -->
+            <div class="hero-text">
+                <h1>Bridging the R&D <span>Complexity Gap</span></h1>
+                <p>By leveraging mRNA platforms and real-time clinical modeling, we ensure that the therapies of tomorrow are accessible today. Lab to Life, without compromise.</p>
+                <a href="Pipeline.html" class="cn">Explore R&D Portfolio</a>
+            </div>
+
+            <!-- RIGHT COLUMN: SINGLE COMPACT RESEARCHER PORTAL -->
+            <div class="form">
+                <h2>Researcher Portal</h2>
+                <p>Secure Node Access for Partners</p>
+                
+                <div class="form-input-group">
+                    <ion-icon name="mail-outline"></ion-icon>
+                    <input type="email" id="institutionalEmail" placeholder="Institutional Email">
+                </div>
+                
+                <div class="form-input-group">
+                    <ion-icon name="lock-closed-outline"></ion-icon>
+                    <input type="password" id="accessToken" placeholder="Access Token">
+
+                </div>
+                
+                <button class="btn-portal" id="authorizeBtn">AUTHORIZE ENTRY</button>
+
+                <div class="form-footer-oauth">
+                    <span>Secure Auth via</span>
+                    <div class="oauth-icons-row">
+                        <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                        <a href="#"><ion-icon name="settings-outline"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- TECHNICAL INFRASTRUCTURE SEGMENT -->
+    <section class="info-section">
+        <div class="container">
+            <h2 class="section-title">Bridging the R&D Complexity Gap</h2>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Synthetic Biology</h3>
+                    <p>Developing high-value biologics from sustainable resources. Our bioreactors utilize proprietary microbes to synthesize complex proteins with 40% less waste than traditional chemical synthesis.</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>AI-Diagnostics</h3>
+                    <p>Our neural networks analyze diagnostic imaging in real-time, reducing the "Time-to-Treatment" window by flagging critical anomalies for human verification within seconds.</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Eco-Manufacturing</h3>
+                    <p>Scalable, net-zero drug production. We are building the first carbon-neutral pharmaceutical manufacturing hub, ensuring medicine helps people without hurting the planet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORPORATE METRICS DISPLAY SEGMENT -->
+    <section class="parallax-impact">
+        <div class="impact-content">
+            <h2>14 Clinical Pipelines. 1 Vision.</h2>
+            <p>From mRNA multi-antigen platforms to CRISPR-Cas12 gene editing, we are focused on the diseases that define our generation.</p>
+            <div class="stat-container">
+                <div class="stat-item">
+                    <h3 class="count" data-target="14">0</h3>
+                    <p>Active Trials</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="count" data-target="82">0</h3>
+                    <p>Patents Filed</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="count" data-target="100">0</h3>
+                    <p>% Sustainable</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER TERMINAL CONTAINER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-about">
+                <h2 class="logo">NextGen<span>Biomed</span></h2>
+                <p>Leading the global transition toward integrated biotechnology and AI-driven healthcare solutions. Lab to Life.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Ecosystem</h4>
+                <ul>
+                    <li><a href="Pipeline.html">R&D Portfolio</a></li>
+                    <li><a href="Insights.html">Industry Trends</a></li>
+                    <li><a href="about.html">Our Ethos</a></li>
+                    <li><a href="teampage.html">Our Ethos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>                                                                                
+                <ul>
+                    <li><a href="contact us.html">Partnerships</a></li>
+                    <li><a href="contact us.html">Technical Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 NextGenBiomed Global Ecosystem. All Rights Reserved.</p>
+    </footer>
+    <script>
+document.getElementById('authorizeBtn').addEventListener('click', function(event) {
+    event.preventDefault(); // Stops page from refreshing
+
+    // Read values from the screen
+    const emailValue = document.getElementById('institutionalEmail').value.trim();
+    const tokenValue = document.getElementById('accessToken').value.trim();
+
+    // Check if fields are empty
+    if (emailValue === "" || tokenValue === "") {
+        alert("Please enter both your institutional email and access token.");
+        return;
+    }
+
+    // Temporary test credentials
+    const validEmail = "admin@nextgenbiomed.com";
+    const validToken = "secure2026";
+
+    if (emailValue === validEmail && tokenValue === validToken) {
+        alert("Authorization Granted! Opening Research Portal dashboard...");
+        // Redirect to a dashboard page
+        window.location.href = "research.html"; 
+    } else {
+        alert("Access Denied: Invalid credentials.");
+    }
+});
+</script>
+</body>
+
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Leadership | NextGenBiomed</title>
+    <link rel="stylesheet" href="style css.css">
+    <script src="script.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <h2 class="logo">NextGen<span>Biomed</span></h2>
+        <div class="menu">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="Pipeline.html">R&D PIPELINE</a></li>
+                <li><a href="Insights.html">INSIGHTS</a></li>
+                <li><a href="teampage.html">Our Ethos</a></li>
+                <li><a href="contact us.html" class="active">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-content contact-main">
+        <header class="section-header center">
+            <h1>Get in Touch</h1>
+            <p>Connect with our administrative and technical leads to discuss partnerships, research nodes, or
+                investment opportunities.</p>
+        </header>
+
+        <div class="contact-wrapper">
+            <div class="contact-sidebar">
+                <section class="hq-info">
+                    <h3>Global Headquarters</h3>
+                    <p><ion-icon name="location-outline"></ion-icon> 01 Innovation Drive, Northridge Tech Park, Harare
+                    </p>
+                    <p><ion-icon name="mail-open-outline"></ion-icon> partnerships@nextgenbiomed.com</p>
+                    <p><ion-icon name="time-outline"></ion-icon> Mon - Fri: 08:00 - 17:00 CAT</p>
+                </section>
+
+                <section class="department-list">
+                    <h3>Departmental Directory</h3>
+                    <div class="dept">
+                        <span>R&D Inquiries:</span>
+                        <p>rd-node-alpha@nextgenbiomed.com</p>
+                    </div>
+                    <div class="dept">
+                        <span>Media & Press:</span>
+                        <p>media@nextgenbiomed.com</p>
+                    </div>
+                    <div class="dept">
+                        <span>Investor Relations:</span>
+                        <p>investors@nextgenbiomed.com</p>
+                    </div>
+                </section>
+            </div>
+
+            <div class="leadership-profiles">
+                <div class="profile-card">
+                    <div class="img-frame">
+                        <img src="mudi.jpg" alt="Mudiwa Mawere">
+                    </div>
+                    <div class="profile-details">
+                        <h3>Miss Mudiwa Mawere</h3>
+                        <span class="badge">Administrative Lead</span>
+                        <p>Mawere oversees international partnerships and institutional communications. She is the
+                            primary contact for collaborative agreements.</p>
+                        <a href="tel:0778032862" class="contact-link"><ion-icon name="call"></ion-icon> 07780328628</a>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="img-frame">
+                        <img src="ray.jpg" alt="Mr. Sibanda">
+                    </div>
+                    <div class="profile-details">
+                        <h3>Mr. Nyarongwe</h3>
+                        <span class="badge">Technical Coordinator</span>
+                        <p>Nyarongwe leads the hardware and technical logistics for the clinical pipeline. Contact him for
+                            manufacturing or technical specifications.</p>
+                        <a href="tel:0789900825" class="contact-link"><ion-icon name="call"></ion-icon> 0789900825</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-container-compact">
+                <form id="contactForm" class="glass-form-alt">
+                    <h3>Partnership Inquiry</h3>
+                    <div class="input-row">
+                        <input type="text" placeholder="First Name" required>
+                        <input type="text" placeholder="Last Name" required>
+                    </div>
+                    <input type="email" placeholder="Institutional Email" required>
+                    <select required>
+                        <option value="" disabled selected>Nature of Inquiry</option>
+                        <option>Clinical Research Collaboration</option>
+                        <option>Equity Investment</option>
+                        <option>Manufacturing Partnership</option>
+                        <option>Supplier Application</option>
+                    </select>
+                    <textarea placeholder="Tell us about your organization or project..." rows="5"></textarea>
+                    <button type="submit" class="btn-submit">Submit to Registry</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56953.51475765668!2d31.0287738!3d-17.8248584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1931a4e706b17107%3A0x73c09f3e5da98797!2sHarare%2C%20Zimbabwe!5e0!3m2!1sen!2szw!4v1700000000000!5m2!1sen!2szw"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-about">
+                <h2 class="logo">NextGen<span>Biomed</span></h2>
+                <p>Innovating the Future of Human Health. Lab to Life.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Access</h4>
+                <ul>
+                    <li><a href="Pipeline.html">R&D Portfolio</a></li>
+                    <li><a href="Insights.html">Industry Trends</a></li>
+                    <li><a href="teampage.html">Our Ethos</a></li>
+                    <li><a href="contact us.html">Partnerships</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 NextGenBiomed Global Ecosystem. All Rights Reserved.</p>
+    </footer>
+    <script>// Feature 2: Form Validation for Contact Page
+const contactForm = document.querySelector('#contact-form');
+if(contactForm) {
+    contactForm.addEventListener('submit', function(e) {
+        const email = document.querySelector('#email').value;
+        if(!email.includes('@')) {
+            e.preventDefault();
+            alert("Please enter a valid email address.");
+        } else {
+            alert("Message sent successfully!");
+        }
+    });
+}</script>
+
+</body>
+
+</html>
